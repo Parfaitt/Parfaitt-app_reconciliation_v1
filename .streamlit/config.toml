@@ -1,0 +1,14 @@
+[server]
+maxUploadSize = 5000
+maxMessageSize = 5000
+enableCORS = true
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1e3c72"
+backgroundColor = "#f0f2f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#000000"
